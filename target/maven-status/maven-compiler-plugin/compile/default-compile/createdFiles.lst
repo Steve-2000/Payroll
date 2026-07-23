@@ -1,0 +1,5 @@
+dao\ContributionDao.class
+services\TestServlet.class
+Db\DBUtil.class
+services\ContributionServlet.class
+model\Contribution.class
